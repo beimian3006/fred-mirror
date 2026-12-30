@@ -1,0 +1,270 @@
+{
+  "utc": "2026-12-30T04:42:31.545786+00:00",
+  "asia_shanghai": "2026-12-30T12:42:31.545786+08:00",
+  "summary": {
+    "total": 35,
+    "ok": 35,
+    "failed": 0,
+    "preserved": 0,
+    "alfred_total": 1,
+    "alfred_ok": 1,
+    "alfred_failed": 0,
+    "alfred_skipped": 0
+  },
+  "fred": {
+    "BAA": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 1295,
+      "err": ""
+    },
+    "BAA10Y": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-12-24",
+      "rows": 10691,
+      "err": ""
+    },
+    "CANCPIALLMINMEI": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2025-03-01",
+      "rows": 1335,
+      "err": ""
+    },
+    "CPIAUCNS": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 1367,
+      "err": ""
+    },
+    "DBAA": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-12-24",
+      "rows": 10691,
+      "err": ""
+    },
+    "DEUCPIALLMINMEI": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2025-03-01",
+      "rows": 843,
+      "err": ""
+    },
+    "DFF": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-12-28",
+      "rows": 26479,
+      "err": ""
+    },
+    "DGS10": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-12-28",
+      "rows": 16955,
+      "err": ""
+    },
+    "DGS2": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-12-28",
+      "rows": 13195,
+      "err": ""
+    },
+    "DGS30": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-12-28",
+      "rows": 13010,
+      "err": ""
+    },
+    "DGS3MO": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-12-28",
+      "rows": 11825,
+      "err": ""
+    },
+    "DTB3": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-12-28",
+      "rows": 19041,
+      "err": ""
+    },
+    "FEDFUNDS": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 869,
+      "err": ""
+    },
+    "GBRCPIALLMINMEI": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2025-03-01",
+      "rows": 843,
+      "err": ""
+    },
+    "GDPC1": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-07-01",
+      "rows": 319,
+      "err": ""
+    },
+    "GS10": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 884,
+      "err": ""
+    },
+    "GS2": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 606,
+      "err": ""
+    },
+    "IR3TIB01CAM156N": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 851,
+      "err": ""
+    },
+    "IR3TIB01DEM156N": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 803,
+      "err": ""
+    },
+    "IR3TIB01GBM156N": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-01-01",
+      "rows": 829,
+      "err": ""
+    },
+    "IRSTCI01GBM156N": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 587,
+      "err": ""
+    },
+    "IRSTCI01JPM156N": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 497,
+      "err": ""
+    },
+    "JPNRGDPEXP": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-07-01",
+      "rows": 131,
+      "err": ""
+    },
+    "NAEXKP01DEQ657S": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-07-01",
+      "rows": 226,
+      "err": ""
+    },
+    "NGDPRSAXDCCAQ": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-07-01",
+      "rows": 263,
+      "err": ""
+    },
+    "NGDPRSAXDCGBQ": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-07-01",
+      "rows": 287,
+      "err": ""
+    },
+    "NNCABIS": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 755,
+      "err": ""
+    },
+    "NNDEBIS": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 755,
+      "err": ""
+    },
+    "NNGBBIS": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 755,
+      "err": ""
+    },
+    "NNJPBIS": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 755,
+      "err": ""
+    },
+    "NNUSBIS": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 755,
+      "err": ""
+    },
+    "RRPONTSYD": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-12-29",
+      "rows": 6233,
+      "err": ""
+    },
+    "TB3MS": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-11-01",
+      "rows": 1115,
+      "err": ""
+    },
+    "WALCL": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-12-23",
+      "rows": 1254,
+      "err": ""
+    },
+    "WTREGEN": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-12-23",
+      "rows": 2138,
+      "err": ""
+    }
+  },
+  "alfred": {
+    "GDPC1_2026-11-30": {
+      "ok": true,
+      "source": "api",
+      "latest_date": "2026-07-01",
+      "rows": 319,
+      "err": ""
+    }
+  }
+}
