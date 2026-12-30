@@ -1,0 +1,31 @@
+name: FRED mirror
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "15 10 * * *"
+    - cron: "15 22 * * *"
+
+permissions:
+  contents: write
+
+concurrency: fred-mirror
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh series and vintages
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python3 fetch_fred.py
+      - name: Publish available updates even after a failed refresh
+        if: always()
+        run: |
+          if [ -d data ] && [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- data/
+            git commit -m "Refresh public economic data"
+            git push
+          fi
