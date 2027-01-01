@@ -1,6 +1,6 @@
 {
-  "utc": "2027-01-01T02:46:02.412702+00:00",
-  "asia_shanghai": "2027-01-01T10:46:02.412702+08:00",
+  "utc": "2027-01-01T02:59:37.518375+00:00",
+  "asia_shanghai": "2027-01-01T10:59:37.518375+08:00",
   "summary": {
     "total": 35,
     "ok": 35,
@@ -9,7 +9,11 @@
     "alfred_total": 2,
     "alfred_ok": 0,
     "alfred_failed": 0,
-    "alfred_skipped": 2
+    "alfred_skipped": 2,
+    "index_total": 4,
+    "index_ok": 4,
+    "index_failed": 0,
+    "index_preserved": 0
   },
   "fred": {
     "BAA": {
@@ -271,6 +275,36 @@
       "source": "skipped",
       "latest_date": "2026-07-01",
       "rows": 319,
+      "err": ""
+    }
+  },
+  "index": {
+    "GDAXI": {
+      "ok": true,
+      "source": "ft",
+      "latest_date": "2026-12-30",
+      "rows": 524,
+      "err": ""
+    },
+    "N225": {
+      "ok": true,
+      "source": "ft",
+      "latest_date": "2026-12-30",
+      "rows": 505,
+      "err": ""
+    },
+    "FTSE": {
+      "ok": true,
+      "source": "ft",
+      "latest_date": "2026-12-31",
+      "rows": 525,
+      "err": ""
+    },
+    "GSPTSE": {
+      "ok": true,
+      "source": "ft",
+      "latest_date": "2026-12-31",
+      "rows": 521,
       "err": ""
     }
   }
