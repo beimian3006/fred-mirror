@@ -1,15 +1,15 @@
 {
-  "utc": "2026-12-31T17:56:22.331031+00:00",
-  "asia_shanghai": "2027-01-01T01:56:22.331031+08:00",
+  "utc": "2027-01-01T02:46:02.412702+00:00",
+  "asia_shanghai": "2027-01-01T10:46:02.412702+08:00",
   "summary": {
     "total": 35,
     "ok": 35,
     "failed": 0,
     "preserved": 0,
     "alfred_total": 2,
-    "alfred_ok": 1,
+    "alfred_ok": 0,
     "alfred_failed": 0,
-    "alfred_skipped": 1
+    "alfred_skipped": 2
   },
   "fred": {
     "BAA": {
@@ -22,8 +22,8 @@
     "BAA10Y": {
       "ok": true,
       "source": "api",
-      "latest_date": "2026-12-29",
-      "rows": 10694,
+      "latest_date": "2026-12-30",
+      "rows": 10695,
       "err": ""
     },
     "CANCPIALLMINMEI": {
@@ -57,43 +57,43 @@
     "DFF": {
       "ok": true,
       "source": "api",
-      "latest_date": "2026-12-29",
-      "rows": 26480,
+      "latest_date": "2026-12-30",
+      "rows": 26481,
       "err": ""
     },
     "DGS10": {
       "ok": true,
       "source": "api",
-      "latest_date": "2026-12-29",
-      "rows": 16956,
+      "latest_date": "2026-12-30",
+      "rows": 16957,
       "err": ""
     },
     "DGS2": {
       "ok": true,
       "source": "api",
-      "latest_date": "2026-12-29",
-      "rows": 13196,
+      "latest_date": "2026-12-30",
+      "rows": 13197,
       "err": ""
     },
     "DGS30": {
       "ok": true,
       "source": "api",
-      "latest_date": "2026-12-29",
-      "rows": 13011,
+      "latest_date": "2026-12-30",
+      "rows": 13012,
       "err": ""
     },
     "DGS3MO": {
       "ok": true,
       "source": "api",
-      "latest_date": "2026-12-29",
-      "rows": 11826,
+      "latest_date": "2026-12-30",
+      "rows": 11827,
       "err": ""
     },
     "DTB3": {
       "ok": true,
       "source": "api",
-      "latest_date": "2026-12-29",
-      "rows": 19042,
+      "latest_date": "2026-12-30",
+      "rows": 19043,
       "err": ""
     },
     "FEDFUNDS": {
@@ -232,8 +232,8 @@
     "RRPONTSYD": {
       "ok": true,
       "source": "api",
-      "latest_date": "2026-12-30",
-      "rows": 6234,
+      "latest_date": "2026-12-31",
+      "rows": 6235,
       "err": ""
     },
     "TB3MS": {
@@ -246,15 +246,15 @@
     "WALCL": {
       "ok": true,
       "source": "api",
-      "latest_date": "2026-12-23",
-      "rows": 1254,
+      "latest_date": "2026-12-30",
+      "rows": 1255,
       "err": ""
     },
     "WTREGEN": {
       "ok": true,
       "source": "api",
-      "latest_date": "2026-12-23",
-      "rows": 2138,
+      "latest_date": "2026-12-30",
+      "rows": 2139,
       "err": ""
     }
   },
@@ -268,7 +268,7 @@
     },
     "GDPC1_2026-12-31": {
       "ok": true,
-      "source": "api",
+      "source": "skipped",
       "latest_date": "2026-07-01",
       "rows": 319,
       "err": ""
