@@ -1,6 +1,6 @@
 {
-  "utc": "2027-01-01T18:17:17.316025+00:00",
-  "asia_shanghai": "2027-01-02T02:17:17.316025+08:00",
+  "utc": "2027-01-02T02:42:34.075795+00:00",
+  "asia_shanghai": "2027-01-02T10:42:34.075795+08:00",
   "summary": {
     "total": 35,
     "ok": 35,
@@ -283,28 +283,28 @@
       "ok": true,
       "source": "ft",
       "latest_date": "2026-12-30",
-      "rows": 524,
+      "rows": 523,
       "err": ""
     },
     "N225": {
       "ok": true,
       "source": "ft",
       "latest_date": "2026-12-30",
-      "rows": 505,
+      "rows": 504,
       "err": ""
     },
     "FTSE": {
       "ok": true,
       "source": "ft",
       "latest_date": "2026-12-31",
-      "rows": 525,
+      "rows": 524,
       "err": ""
     },
     "GSPTSE": {
       "ok": true,
       "source": "ft",
       "latest_date": "2026-12-31",
-      "rows": 521,
+      "rows": 520,
       "err": ""
     }
   }
